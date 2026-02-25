@@ -1,1 +1,1 @@
-Welcome to the Lumania wiki![luisstinkt3](Luisstinkt)
+Welcome to the Lumania wiki! [luisstinkt3](Luisstinkt)
